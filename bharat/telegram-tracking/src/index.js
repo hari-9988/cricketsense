@@ -164,7 +164,7 @@ action_source: "website",
 event_source_url: env.LANDING_PAGE_URL,
 user_data: userData
 }]
-  test_event_code: env.TEST76605
+  test_event_code: env.TEST_EVENT_CODE
 };
 
 await env.DB.prepare(`
