@@ -1,4 +1,4 @@
-name = "cricket-telegram-tracking"
+name = "bharat-telegram-tracking"
 main = "src/index.js"
 compatibility_date = "2026-11-25"
 
