@@ -1,0 +1,17 @@
+name = "cricket-telegram-tracking"
+main = "src/index.js"
+compatibility_date = "2026-11-25"
+
+[vars]
+TELEGRAM_CHAT_ID = "-1003670100599"
+META_PIXEL_ID = "1183994404361808"
+META_API_VERSION = "v25.0"
+LANDING_PAGE_URL = "https://cricketsense.site/sense"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cricket-tracking"
+database_id = "39afe953-f3aa-4d9b-8930-31b512c8dedd"
+
+[triggers]
+crons = ["* * * * *"]
